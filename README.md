@@ -116,9 +116,4 @@ A job-board project focused on ICT opportunities in Zambia. Current work include
 
 <sub>These cards are generated from GitHub data. Language usage reflects code in public repositories, not skill level. Contribution streaks are based on GitHub contribution activity.</sub>
 
-## Beyond Coding
-
-I'm a Tottenham Hotspur supporter.
-
-[![Tottenham Hotspur](https://img.shields.io/badge/Tottenham_Hotspur-Official_Site-132257?style=for-the-badge&logo=tottenhamhotspur&logoColor=white)](https://www.tottenhamhotspur.com/)
 
