@@ -10,9 +10,9 @@ I'm learning software development by building practical projects, completing cou
 ## About Me
 
 - I'm studying Software Engineering at ZUT.
-- Most of my practical experience so far comes from coursework, personal projects, and learning by doing.
-- I enjoy working on web applications, mobile apps, APIs, and database-backed projects.
-- I'm still developing my skills and try to be honest about what I've built, what I've contributed to, and what I'm still learning.
+- Most of my practical experience so far comes from coursework, personal projects and learning by doing.
+- I enjoy working on web applications, mobile apps, APIs and database-backed projects.
+- I'm still developing my skills and try to be honest about what I've built, what I've contributed to and what I'm still learning.
 
 ## Tech Stack
 
